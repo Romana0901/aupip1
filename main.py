@@ -8,11 +8,11 @@ def home():
 
 @app.route("/kontakt")
 def contact():
-    return "Moj kontakt broj je 063 123 456."
+    return "Moj kontakt broj je 063 400 707."
 
 @app.route("/email")
 def email():
-    return "Moj email je hrvoje.ljubic@sum.ba"
+    return "Moj email je romana.rozic@fpmoz.sum.ba"
 
 @app.route("/pozdrav/<ime>")
 def pozdrav(ime):
